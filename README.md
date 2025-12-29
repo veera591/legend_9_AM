@@ -1,2 +1,5 @@
 # legend_9_AM
-SIBI
+Hello Everyone
+Creating the repo
+Cloning the repo
+Opening the Vs code
